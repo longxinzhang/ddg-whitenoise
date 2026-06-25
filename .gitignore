@@ -1,0 +1,17 @@
+.DS_Store
+
+# Xcode user state
+*.xcuserstate
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+
+# Build products
+DerivedData/
+build/
+*.ipa
+*.dSYM
+*.dSYM.zip
+
+# Local duplicate source media. The app uses the copies in WhiteNoise/Resources.
+/forest.mp4
+/whitenoise.mp3
